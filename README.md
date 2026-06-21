@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Jyothirmai Kitla 👋
 
-<!--
-**jyothirmaikitla-05/jyothirmaikitla-05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student
 
-Here are some ideas to get you started:
+💻 Passionate about Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🐍 Python Developer
+
+🤖 AI Enthusiast
+
+🚀 Building projects and learning new technologies every day
+
+## About Me
+
+- 🌱 Currently learning Full Stack Web Development
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 💡 Interested in creating innovative software solutions
+- 📚 Continuously improving my coding skills
+
+## Skills
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- Git & GitHub
+- AI & Machine Learning Basics
+
+## Goals
+
+- Become a Full Stack Developer
+- Build AI-powered applications
+- Contribute to Open Source Projects
+- Gain real-world development experience
